@@ -1,0 +1,23 @@
+# configs/qlearning_v2.yaml
+# ─────────────────────────────────────────────
+# Experiment: Q-learning with faster decay (v2)
+# Run: python train.py --config configs/qlearning_v2.yaml
+# ─────────────────────────────────────────────
+
+run_id          : "exp-qlearning-v2"
+episodes        : 500
+steps_per_ep    : 50
+seed            : 42
+
+agent:
+  learning_rate   : 0.15
+  discount_factor : 0.95
+  epsilon         : 1.0
+  epsilon_decay   : 0.990   # decays faster → less exploration
+  epsilon_min     : 0.01
+
+paths:
+  model   : "models/policy_v2.pkl"
+  results : "results/training_results_v2.csv"
+  log     : "experiments/exp2_log.json"
+  rewards : "results/rewards_v2.png"

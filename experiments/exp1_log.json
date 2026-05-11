@@ -1,0 +1,25 @@
+{
+  "run_id": "exp-qlearning-v1",
+  "config": {
+    "run_id": "exp-qlearning-v1",
+    "episodes": 500,
+    "steps_per_ep": 50,
+    "seed": 42,
+    "agent": {
+      "learning_rate": 0.1,
+      "discount_factor": 0.95,
+      "epsilon": 1.0,
+      "epsilon_decay": 0.995,
+      "epsilon_min": 0.01
+    },
+    "paths": {
+      "model": "models/policy_v1.pkl",
+      "results": "results/training_results_v1.csv",
+      "log": "experiments/exp1_log.json",
+      "rewards": "results/rewards_v1.png"
+    }
+  },
+  "elapsed_sec": 0.17,
+  "avg_reward_final50": -522.62,
+  "q_table_states": 92
+}
